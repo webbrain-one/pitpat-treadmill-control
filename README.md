@@ -1,3 +1,5 @@
+
+
 # PitPat Treadmill Control
 
 ![Screenshot of PitPat Treadmill Control Dashboard](assets/screenshot.png)
@@ -67,7 +69,7 @@ Run with default settings (port 8050, host 0.0.0.0):
 docker run -d -p 8050:8050 --name pitpat pitpat-treadmill-control
 ```
 
-Customize with environment variables:
+Customize with command-line arguments:
 ```bash
 docker run -d \
   -p 8050:8050 \
